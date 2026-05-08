@@ -1,0 +1,243 @@
+{
+  "users": [
+    {
+      "id": "u-admin-1",
+      "fullName": "System Admin",
+      "email": "admin@clinic.com",
+      "passwordHash": "$2a$10$cBn4RZH3P6uONzhjbSD0e.JrVvIoRUGgkixjE3jpGEbenaHEwbAeS",
+      "role": "admin",
+      "phoneNumber": "+77000000001",
+      "address": "Regional HQ",
+      "createdAt": "2026-05-08T10:16:17.027Z",
+      "updatedAt": "2026-05-08T10:16:17.028Z"
+    },
+    {
+      "id": "u-clinician-1",
+      "fullName": "Clinic Clinician",
+      "email": "clinician@clinic.com",
+      "passwordHash": "$2a$10$HvQIVyV4feIg/0eMwwIoyuxdDYhcvOX0.NGHdNpltdUlMyNhwyi2y",
+      "role": "clinician",
+      "phoneNumber": "+77000000002",
+      "address": "Rural Clinic A",
+      "createdAt": "2026-05-08T10:16:17.028Z",
+      "updatedAt": "2026-05-08T10:16:17.028Z"
+    },
+    {
+      "id": "u-patient-1",
+      "fullName": "Aruzhan Bek",
+      "email": "patient@clinic.com",
+      "passwordHash": "$2a$10$/mj21QIfbNQKdZgCd7B.3e9WmgdFkCbdpX4AwMQLBjURZJVOIPDV6",
+      "role": "patient",
+      "phoneNumber": "+77000000003",
+      "address": "Village North",
+      "createdAt": "2026-05-08T10:16:17.028Z",
+      "updatedAt": "2026-05-08T10:16:17.028Z"
+    },
+    {
+      "id": "u-OFplcKKU1x",
+      "fullName": "Алмас А",
+      "email": "1234@gmail.com",
+      "passwordHash": "$2a$10$CwVTpDxNmrjrqQjXk76pCOdEERbTTWV6buDNISDyTUahneaJMFemK",
+      "role": "patient",
+      "phoneNumber": "+77058526336",
+      "address": "мкр9",
+      "createdAt": "2026-05-08T10:24:38.128Z",
+      "updatedAt": "2026-05-08T10:24:38.128Z"
+    },
+    {
+      "id": "u-DwlI7fLGPM",
+      "fullName": "Ernur",
+      "email": "er123@gmail.com",
+      "passwordHash": "$2a$10$ddVX6aa9SG/LlYFavFp4beZWWp2ct2IkMlrkF.hLqd./vfYRdX0ra",
+      "demoPassword": "Era12345",
+      "role": "patient",
+      "phoneNumber": "+77524852100",
+      "address": "shymkent",
+      "createdAt": "2026-05-08T12:06:50.657Z",
+      "updatedAt": "2026-05-08T12:06:50.657Z"
+    }
+  ],
+  "patients": [
+    {
+      "id": "p-1",
+      "userId": "u-patient-1",
+      "fullName": "Aruzhan Bek",
+      "age": 41,
+      "gender": "female",
+      "phoneNumber": "+77000000003",
+      "address": "Village North",
+      "emergencyContact": "+77000000999",
+      "vitals": {
+        "temperature": 37.2,
+        "bloodPressure": 126,
+        "pulseRate": 77,
+        "oxygenLevel": 97
+      },
+      "medical": {
+        "chronicDiseases": [
+          "Diabetes"
+        ],
+        "allergies": "Penicillin",
+        "notes": "Monthly check required"
+      },
+      "status": "stable",
+      "createdBy": "u-clinician-1",
+      "createdAt": "2026-05-08T10:16:17.028Z",
+      "updatedAt": "2026-05-08T10:16:17.028Z",
+      "healthHistory": []
+    },
+    {
+      "id": "p-w9AxSj5XBo",
+      "userId": "u-OFplcKKU1x",
+      "fullName": "Алмас А",
+      "age": 21,
+      "gender": "male",
+      "phoneNumber": "+77058526336",
+      "address": "мкр9",
+      "emergencyContact": "",
+      "vitals": {
+        "temperature": 38.9,
+        "bloodPressure": 120,
+        "pulseRate": 80,
+        "oxygenLevel": 95
+      },
+      "medical": {
+        "chronicDiseases": [],
+        "allergies": "",
+        "notes": ""
+      },
+      "status": "critical",
+      "createdBy": "u-OFplcKKU1x",
+      "createdAt": "2026-05-08T10:24:38.128Z",
+      "updatedAt": "2026-05-08T11:43:12.350Z",
+      "healthHistory": [
+        {
+          "vitals": {
+            "temperature": 38.9,
+            "bloodPressure": 120,
+            "pulseRate": 80,
+            "oxygenLevel": 95
+          },
+          "medical": {
+            "chronicDiseases": [],
+            "allergies": "",
+            "notes": ""
+          },
+          "status": "critical",
+          "updatedBy": "u-OFplcKKU1x",
+          "updatedAt": "2026-05-08T10:26:13.221Z"
+        },
+        {
+          "vitals": {
+            "temperature": 38.9,
+            "bloodPressure": 120,
+            "pulseRate": 80,
+            "oxygenLevel": 95
+          },
+          "medical": {
+            "chronicDiseases": [],
+            "allergies": "",
+            "notes": ""
+          },
+          "status": "critical",
+          "updatedBy": "u-admin-1",
+          "updatedAt": "2026-05-08T11:43:12.350Z"
+        }
+      ]
+    },
+    {
+      "id": "p-Ymp-a9gjN7",
+      "userId": null,
+      "fullName": "nurs",
+      "age": 20,
+      "gender": "male",
+      "phoneNumber": "+77025204512",
+      "address": "almaty",
+      "emergencyContact": "+77776542102",
+      "vitals": {
+        "temperature": 36.8,
+        "bloodPressure": 120,
+        "pulseRate": 70,
+        "oxygenLevel": 98
+      },
+      "medical": {
+        "chronicDiseases": [
+          "Hypertension"
+        ],
+        "allergies": "",
+        "notes": ""
+      },
+      "status": "stable",
+      "createdBy": "u-admin-1",
+      "createdAt": "2026-05-08T12:04:47.926Z",
+      "updatedAt": "2026-05-08T12:04:47.926Z",
+      "healthHistory": [
+        {
+          "vitals": {
+            "temperature": 36.8,
+            "bloodPressure": 120,
+            "pulseRate": 70,
+            "oxygenLevel": 98
+          },
+          "medical": {
+            "chronicDiseases": [
+              "Hypertension"
+            ],
+            "allergies": "",
+            "notes": ""
+          },
+          "status": "stable",
+          "updatedBy": "u-admin-1",
+          "updatedAt": "2026-05-08T12:04:47.926Z"
+        }
+      ]
+    },
+    {
+      "id": "p--t0mkzFVgT",
+      "userId": "u-DwlI7fLGPM",
+      "fullName": "Ernur",
+      "age": 0,
+      "gender": "male",
+      "phoneNumber": "+77524852100",
+      "address": "shymkent",
+      "emergencyContact": "",
+      "vitals": {
+        "temperature": 35,
+        "bloodPressure": 140,
+        "pulseRate": 85,
+        "oxygenLevel": 89
+      },
+      "medical": {
+        "chronicDiseases": [
+          "Asthma"
+        ],
+        "allergies": "",
+        "notes": ""
+      },
+      "status": "critical",
+      "createdBy": "u-DwlI7fLGPM",
+      "createdAt": "2026-05-08T12:06:50.657Z",
+      "updatedAt": "2026-05-08T12:07:26.900Z",
+      "healthHistory": [
+        {
+          "vitals": {
+            "temperature": 35,
+            "bloodPressure": 140,
+            "pulseRate": 85,
+            "oxygenLevel": 89
+          },
+          "medical": {
+            "chronicDiseases": [
+              "Asthma"
+            ],
+            "allergies": "",
+            "notes": ""
+          },
+          "status": "critical",
+          "updatedBy": "u-DwlI7fLGPM",
+          "updatedAt": "2026-05-08T12:07:26.900Z"
+        }
+      ]
+    }
+  ]
+}
